@@ -1,0 +1,38 @@
+.module-card {
+  width: 220px;
+  height: 120px;
+  background-color: #f4f4f4;
+  border-radius: 8px;
+  position: relative;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.module-card:hover {
+  transform: translateY(-5px);
+}
+
+.module-content {
+  padding: 1rem;
+  font-size: 1rem;
+  position: relative;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.rombo {
+  width: 20px;
+  height: 20px;
+  transform: rotate(45deg);
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.module-card:hover .rombo {
+  transform: rotate(135deg);
+  background-color: #333;
+}
